@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X90 | Comunidade</title>
+    <style>
+        /* Reset básico e variáveis de cor (Foco em Preto e Branco) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section (Início do site baseado na image_6012e6.jpg) */
+        header {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 1px solid #222;
+        }
+
+        .logo-container img {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 20px;
+            filter: drop-shadow(0px 0px 10px rgba(255, 255, 255, 0.1));
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #b3b3b3;
+            max-width: 600px;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .btn-discord {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-discord:hover {
+            background-color: #e6e6e6;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+        }
+
+        /* Seção "O que você encontra?" (Baseado na image_6012e4.png) */
+        .features-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .features-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .grid-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #121212;
+            border: 1px solid #222;
+            border-radius: 12px;
+            padding: 35px 25px;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #555;
+            background-color: #161616;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Detalhe estético em branco para os títulos dos cards */
+        .card-title span {
+            color: #ffffff;
+        }
+
+        .card p {
+            color: #a0a0a0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Rodapé do site */
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid #1a1a1a;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        footer h3 {
+            color: #888;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .features-section h2 { font-size: 1.8rem; }
+            .grid-features { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+        <div class="logo-container">
+            <!-- Substitua pelo caminho real da sua imagem se for hospedar -->
+            <img src="ChatGPT Image 27 de jun. de 2026, 01_31_50.png" alt="X90 Logo">
+        </div>
+        <h1>X90</h1>
+        <p>Uma comunidade para quem gosta de games, música, resenha, entretenimento e fazer novas amizades.</p>
+        <a href="https://discord.gg/MppaHyQEAT" target="_blank" class="btn-discord">Entrar no Servidor</a>
+    </header>
+
+    <!-- SEÇÃO O QUE VOCÊ ENCONTRA -->
+    <section class="features-section">
+        <h2>O que você encontra?</h2>
+        
+        <div class="grid-features">
+            <!-- Card Games -->
+            <div class="card">
+                <div class="card-title">🎮 <span>Games</span></div>
+                <p>Partidas, eventos, squads e campeonatos.</p>
+            </div>
+
+            <!-- Card Música -->
+            <div class="card">
+                <div class="card-title">🎵 <span>Música</span></div>
+                <p>Use bots de música e compartilhe suas playlists com a galera.</p>
+            </div>
+
+            <!-- Card Resenha -->
+            <div class="card">
+                <div class="card-title">💬 <span>Resenha</span></div>
+                <p>Converse, faça novas amizades e participe ativamente da comunidade.</p>
+            </div>
+
+            <!-- Card Suporte -->
+            <div class="card">
+                <div class="card-title">🎫 <span>Suporte</span></div>
+                <p>Abra um ticket e nossa equipe responderá rapidamente.</p>
+            </div>
+
+            <!-- Card Chamadas -->
+            <div class="card">
+                <div class="card-title">📞 <span>Chamadas</span></div>
+                <p>Canais de voz para jogar, conversar e ouvir música à vontade.</p>
+            </div>
+
+            <!-- Card Regras -->
+            <div class="card">
+                <div class="card-title">🛡️ <span>Regras</span></div>
+                <p>Respeito, organização e diversão garantida para todos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>GG/X90</h3>
+        <p>Mais que um servidor, uma comunidade.</p>
+    </footer>
+
+</body>
+</html>
